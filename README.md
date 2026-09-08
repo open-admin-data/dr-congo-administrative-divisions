@@ -12,11 +12,12 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/cd](https://openadmindata.org/cd/) |
 | API | [openadmindata.org/api/cd](https://openadmindata.org/api/cd/) |
 | Flag | [PNG](https://onlygames.me/flags-png/cd/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download DR Congo National Anthem MP3](https://onlygames.me/national-anthems/cd/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/cod) · [Population](https://nationdata.org/population/country/cod) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by Province
 
